@@ -21,6 +21,10 @@ ComfyUI/
 pip install requests pillow numpy torch
 ```
 
+## 使用
+
+在 ComfyUI 画布空白区域双击，搜索 `Bqx-GrokIMG` 即可添加节点。基础版用于文生图，Advanced 版本额外支持输入参考图进行图生图。
+
 ## 节点
 
 ### Bqx-GrokIMG（基础版）
